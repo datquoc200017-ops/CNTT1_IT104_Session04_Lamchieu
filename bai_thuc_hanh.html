@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Đăng kí</title>
+
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form method="post">
+        <div>
+            <label for="tai_khoan">First Name:</label>
+            <br>
+            <input type="text" name="tai_khoan_nguoi_dung" required/>
+        </div>
+        <div>
+            <br>
+            <label for="mat_khau">Mật khẩu:</label>
+            <br>
+            <input type="password" id="mat_khau" name="mat_khau_nguoi_dung" required/>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label>
+            <br>
+            <input type="email" id="email" name="email_nguoi_dung" required/>   
+        </div>
+        <br>
+        <div>
+            <label for="confirm_password">Nhập lại mật khẩu:</label>
+            <br>
+            <input type="password" id="confirm_password" name="confirm_password" required>
+        </div>
+        <br>
+        <div>
+            <label for="dob">Ngày sinh:</label>
+            <br>
+            <input type="date" id="dob" name="dob_nguoi_dung" required>
+        </div>
+        <br>
+        <div>
+            <label for="gender">Giới tính:</label>
+            <br>
+            <select name="gender" id="gender">
+                <option value="male">Nam</option>
+                <option value="female">Nữ</option>
+                <option value="other">Khác</option>
+            </select>
+        </div>
+        <br>
+        <br>    
+        <br>
+        <button>Đăng kí</button>
+    </form> 
+
+    
+</body>
+</html>
